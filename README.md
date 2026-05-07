@@ -28,14 +28,14 @@ Instead of directly mapping Student and Teacher using @ManyToMany, this project 
 
 The project uses three tables:
 
-student
-teacher
-student_teacher
+- student
+- teacher
+- student_teacher
 
 ## Relationship
 Student 1 --- many StudentTeacher many --- 1 Teacher
 
 This is implemented using:
-@OneToMany
-@ManyToOne
-FetchType.LAZY
+- @OneToMany
+- @ManyToOne
+- FetchType.LAZY
